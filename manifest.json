@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "TikTok Shop 用户快捷跳转",
+    "version": "1.0",
+    "description": "选中用户名右键快速访问 TikTok 主页，专为卖家后台优化",
+    "permissions": [
+        "contextMenus",
+        "tabs"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "host_permissions": [
+        "https://seller-id.tokopedia.com/*",
+        "https://seller-us.tiktok.com/*",
+        "https://seller.tiktok.com/*"
+    ],
+    "icons": {
+        "48": "icon.png"
+    }
+}
